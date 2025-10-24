@@ -1,0 +1,14 @@
+source env/bin/activate      
+
+jupyter lab
+ 
+mlflow server \
+  --backend-store-uri sqlite:///$PWD/mlflow_data/mlflow.db \
+  --default-artifact-root /Users/gabrielfernandezmora/Documents/IA/UNA/demo/mlflow_data/artifacts
+
+  lsof -i :5000
+  kill -9
+
+streamlit cache clear
+streamlit run app.py
+
