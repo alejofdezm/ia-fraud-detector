@@ -1,0 +1,22 @@
+{
+    "case_id": "CASE-0020",
+    "status": "ANALYSIS_COMPLETE",
+    "created_at": "2025-10-24T09:28:51.265395",
+    "history": [
+        "Caso abierto a las 2025-10-24 09:28:51",
+        "An\u00e1lisis completado. a las 2025-10-24 09:30:38"
+    ],
+    "initial_alert": {
+        "transaction_id": 3483,
+        "client_id_hash": "454f63ac30c8322997ef025edff6abd23e0dbe7b8a3d5126a894e4a168c1b59b",
+        "timestamp": "2023-08-11 13:59:09",
+        "amount": 71.61,
+        "merchant_category": "Transporte",
+        "location_category": "Local",
+        "is_anomaly": 0
+    },
+    "context_data": {
+        "agent_final_analysis": "Agent stopped due to iteration limit or time limit."
+    },
+    "last_updated_at": "2025-10-24T09:30:38.109983"
+}

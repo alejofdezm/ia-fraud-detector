@@ -1,0 +1,22 @@
+{
+    "case_id": "CASE-0021",
+    "status": "ANALYSIS_COMPLETE",
+    "created_at": "2025-10-24T11:39:25.517727",
+    "history": [
+        "Caso abierto a las 2025-10-24 11:39:25",
+        "An\u00e1lisis completado. a las 2025-10-24 11:46:51"
+    ],
+    "initial_alert": {
+        "transaction_id": 1089,
+        "client_id_hash": "2abaca4911e68fa9bfbf3482ee797fd5b9045b841fdff7253557c5fe15de6477",
+        "timestamp": "2023-03-17 13:34:26",
+        "amount": 231.96,
+        "merchant_category": "Retail de Lujo",
+        "location_category": "Local",
+        "is_anomaly": 0
+    },
+    "context_data": {
+        "agent_final_analysis": "Agent stopped due to iteration limit or time limit."
+    },
+    "last_updated_at": "2025-10-24T11:46:51.636493"
+}

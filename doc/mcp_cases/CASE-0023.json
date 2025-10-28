@@ -1,0 +1,22 @@
+{
+    "case_id": "CASE-0023",
+    "status": "ANALYSIS_COMPLETE",
+    "created_at": "2025-10-24T12:16:31.414121",
+    "history": [
+        "Caso abierto a las 2025-10-24 12:16:31",
+        "An\u00e1lisis completado. a las 2025-10-24 12:19:19"
+    ],
+    "initial_alert": {
+        "transaction_id": 4802,
+        "client_id_hash": "785f3ec7eb32f30b90cd0fcf3657d388b5ff4297f2f9716ff66e9b69c05ddd09",
+        "timestamp": "2023-04-21 09:17:56",
+        "amount": 81.47,
+        "merchant_category": "Subastas de Arte",
+        "location_category": "Local",
+        "is_anomaly": 1
+    },
+    "context_data": {
+        "agent_final_analysis": "Agent stopped due to iteration limit or time limit."
+    },
+    "last_updated_at": "2025-10-24T12:19:19.507010"
+}

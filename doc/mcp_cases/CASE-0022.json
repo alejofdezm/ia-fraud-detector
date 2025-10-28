@@ -1,0 +1,18 @@
+{
+    "case_id": "CASE-0022",
+    "status": "OPEN",
+    "created_at": "2025-10-24T12:06:32.903654",
+    "history": [
+        "Caso abierto a las 2025-10-24 12:06:32"
+    ],
+    "initial_alert": {
+        "transaction_id": 8111,
+        "client_id_hash": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+        "timestamp": "2023-01-02 13:55:53",
+        "amount": 52.24,
+        "merchant_category": "Restaurante",
+        "location_category": "Local",
+        "is_anomaly": 0
+    },
+    "context_data": {}
+}

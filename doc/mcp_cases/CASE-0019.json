@@ -1,0 +1,22 @@
+{
+    "case_id": "CASE-0019",
+    "status": "ANALYSIS_COMPLETE",
+    "created_at": "2025-10-24T00:14:18.816488",
+    "history": [
+        "Caso abierto a las 2025-10-24 00:14:18",
+        "An\u00e1lisis completado. a las 2025-10-24 00:14:52"
+    ],
+    "initial_alert": {
+        "transaction_id": 8514,
+        "client_id_hash": "ff2ccb6ba423d356bd549ed4bfb76e96976a0dcde05a09996a1cdb9f83422ec4",
+        "timestamp": "2023-03-15 05:35:03",
+        "amount": 1512.26,
+        "merchant_category": "Transporte",
+        "location_category": "Local",
+        "is_anomaly": 1
+    },
+    "context_data": {
+        "agent_final_analysis": ""
+    },
+    "last_updated_at": "2025-10-24T00:14:52.740156"
+}

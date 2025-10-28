@@ -1,0 +1,22 @@
+{
+    "case_id": "CASE-0018",
+    "status": "ANALYSIS_COMPLETE",
+    "created_at": "2025-10-24T00:13:55.499439",
+    "history": [
+        "Caso abierto a las 2025-10-24 00:13:55",
+        "An\u00e1lisis completado. a las 2025-10-24 00:14:12"
+    ],
+    "initial_alert": {
+        "transaction_id": 7098,
+        "client_id_hash": "e0f05da93a0f5a86a3be5fc0e301606513c9f7e59dac2357348aa0f2f47db984",
+        "timestamp": "2023-01-07 12:02:05",
+        "amount": 474.26,
+        "merchant_category": "Retail de Lujo",
+        "location_category": "Local",
+        "is_anomaly": 0
+    },
+    "context_data": {
+        "agent_final_analysis": "**VEREDICTO:** \u2705 Transacci\u00f3n Verificada \u2705\n**AN\u00c1LISIS:** Esta transacci\u00f3n de $474.26 en 'Retail de Lujo' en ubicaci\u00f3n 'Local' se ajusta perfectamente al patr\u00f3n normal del cliente. El error de reconstrucci\u00f3n (0.24430388909511655) est\u00e1 muy por debajo del umbral (0.3966381793198554), indicando que es consistente con comportamientos previos. Posibles razones: Compra rutinaria en tienda de lujo, com\u00fan en horarios diurnos. No hay indicios de irregularidades, lo que refuerza la confianza en la seguridad de la cuenta.\n**ACCI\u00d3N RECOMENDADA:** Continuar monitoreando, pero no requiere intervenci\u00f3n inmediata. Sugerencia: Enviar notificaci\u00f3n al cliente para confirmar."
+    },
+    "last_updated_at": "2025-10-24T00:14:12.480106"
+}
